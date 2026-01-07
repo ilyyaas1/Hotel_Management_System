@@ -1,0 +1,41 @@
+ .section {
+   padding: 60px 0;
+ }
+ 
+ .section-muted {
+   background-color: #f8f9fa;
+ }
+ 
+ .section-dark {
+   background-color: #0f172a;
+   color: #ffffff;
+ }
+ 
+ .section-title {
+   font-weight: 700;
+   font-size: 32px;
+ }
+ 
+ .section-subtitle {
+   color: #6c757d;
+ }
+ 
+ .feature-icon {
+   width: 56px;
+   height: 56px;
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   border-radius: 50%;
+   background-color: #e9ecef;
+ }
+ 
+ .stats-value {
+   font-size: 36px;
+   font-weight: 700;
+ }
+ 
+ .footer {
+   padding: 30px 0;
+   border-top: 1px solid rgba(0,0,0,0.08);
+ }

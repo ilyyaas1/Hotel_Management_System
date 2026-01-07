@@ -1,0 +1,9 @@
+ .rooms-filters .form-select,
+ .rooms-filters .form-control {
+   background-color: #f8f9fa;
+ }
+ 
+ .rooms-filters .form-select:focus,
+ .rooms-filters .form-control:focus {
+   box-shadow: none;
+ }

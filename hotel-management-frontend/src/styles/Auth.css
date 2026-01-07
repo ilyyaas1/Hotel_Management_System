@@ -1,0 +1,30 @@
+ .auth-wrapper {
+   min-height: 100vh;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+   padding: 24px;
+ }
+ 
+ .auth-card {
+   max-width: 520px;
+   width: 100%;
+ }
+ 
+ .auth-title {
+   font-weight: 700;
+ }
+ 
+ .auth-subtitle {
+   color: #6c757d;
+ }
+ 
+ .password-toggle {
+   position: absolute;
+   right: 12px;
+   top: 50%;
+   transform: translateY(-50%);
+   cursor: pointer;
+   color: #6c757d;
+ }

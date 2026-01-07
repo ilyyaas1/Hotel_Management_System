@@ -1,0 +1,59 @@
+ .hero-section {
+   border-radius: 20px;
+   color: #ffffff;
+ }
+ 
+ .hero-container {
+   padding-top: 25px;
+   margin-left: 60px;
+ }
+ 
+ .hero-title {
+   font-weight: 700;
+   font-size: 64px;
+   color: #ffffff;
+ }
+ 
+ .hero-title-accent {
+   font-weight: 700;
+   font-size: 64px;
+   color: #d09b44;
+ }
+ 
+ .hero-text {
+   font-size: 24px;
+   color: #ffffff;
+   margin-bottom: 50px;
+   max-width: 75%;
+ }
+ 
+ .hero-buttons {
+   display: flex;
+   gap: 20px;
+   margin-bottom: 40px;
+ }
+ 
+ @media (max-width: 992px) {
+   .hero-title,
+   .hero-title-accent {
+     font-size: 48px;
+   }
+   .hero-text {
+     font-size: 20px;
+     max-width: 100%;
+   }
+   .hero-container {
+     margin-left: 0;
+     padding: 25px;
+   }
+ }
+ 
+ @media (max-width: 576px) {
+   .hero-title,
+   .hero-title-accent {
+     font-size: 36px;
+   }
+   .hero-text {
+     font-size: 18px;
+   }
+ }
