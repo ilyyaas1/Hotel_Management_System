@@ -5,7 +5,7 @@ spring.application.name=Hotel-Management-System
 # Example: spring.datasource.password=${DB_PASSWORD}
 spring.datasource.url=jdbc:postgresql://p:5432/hotel_db
 spring.datasource.username=postgres
-spring.datasource.password=ilyass123
+spring.datasource.password=YOUR_SECRET_PASSWORD_HERE
 spring.datasource.driver-class-name=org.postgresql.Driver
 
 # JPA/Hibernate Configuration
@@ -16,7 +16,7 @@ spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
 # JWT Configuration
 # SECURITY WARNING: In production, use environment variables for JWT secret
 # Example: jwt.secret=${JWT_SECRET}
-jwt.secret=3befeab9808c3165df4a2747f41a85199b35ad84424fa18344b277a13981902c
+jwt.secret=YOUR_JWT_SECRET_HERE
 jwt.expiration=86400000
 
 # Logging

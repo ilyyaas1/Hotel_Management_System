@@ -18,7 +18,7 @@ import java.util.function.Function;
 @Service
 public class JwtService {
 
-    @Value("${jwt.secret:3befeab9808c3165df4a2747f41a85199b35ad84424fa18344b277a13981902c}")
+    @Value("${jwt.secret}")
     private String secretKey;
     
     @Value("${jwt.expiration:86400000}") // 24 hours in milliseconds
